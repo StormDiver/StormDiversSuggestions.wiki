@@ -1,1 +1,1 @@
-Welcome to the StormDiversSuggestions wiki!
+View the mod wiki here: https://terrariamods.gamepedia.com/Storm_Diver%27s_Additions_Mod
